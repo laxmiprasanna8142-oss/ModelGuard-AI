@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Database
+*.db
+*.sqlite3
+
+# Environment
+.env
+
+# Storage & Artifacts
+backend/storage/datasets/raw/*
+backend/storage/datasets/processed/*
+backend/storage/models/*
+backend/storage/reports/*
+!backend/storage/**/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
